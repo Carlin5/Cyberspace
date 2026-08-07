@@ -21,14 +21,30 @@
 }
 
 .brand {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 9px;
   flex: 0 0 auto;
 }
 
-.brand img {
+.brand-emblem {
   display: block;
-  width: 154px;
-  height: auto;
+  width: 40px;
+  height: 40px;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  color: #f2f7ff;
+  font: 700 11px/1.05 'DM Mono', monospace;
+  letter-spacing: 0.08em;
+}
+
+.brand-copy b {
+  color: var(--cyan);
+  font-size: 7px;
+  letter-spacing: 0.16em;
 }
 
 .desktop-links {

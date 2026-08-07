@@ -19,7 +19,15 @@ export function Header() {
     <header className="nav-wrap">
       <nav className="nav">
         <Link className="brand" to="/" onClick={() => setOpen(false)}>
-          <img src="/cst-logo-t.png" alt="Cyberspace Technologies" />
+          <img
+            alt=""
+            className="brand-emblem"
+            src="/cst-emblem-t.png"
+          />
+          <span className="brand-copy">
+            CYBERSPACE
+            <b>TECHNOLOGIES</b>
+          </span>
         </Link>
 
         <div className="desktop-links">
