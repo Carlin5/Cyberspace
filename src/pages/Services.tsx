@@ -27,7 +27,11 @@ export function Services() {
         <section className="content-section">
           <div className="service-grid full">
             {services.map((service, index) => (
-              <ServiceCard index={index} key={service.slug} service={service} />
+              <ServiceCard
+                index={index}
+                key={service.slug}
+                service={service}
+              />
             ))}
           </div>
         </section>

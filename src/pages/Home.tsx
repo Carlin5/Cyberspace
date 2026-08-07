@@ -108,7 +108,11 @@ export function Home() {
           </div>
           <div className="service-grid">
             {services.slice(0, 4).map((service, index) => (
-              <ServiceCard index={index} key={service.slug} service={service} />
+              <ServiceCard
+                index={index}
+                key={service.slug}
+                service={service}
+              />
             ))}
           </div>
         </section>

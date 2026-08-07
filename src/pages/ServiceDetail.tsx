@@ -4,6 +4,7 @@ import { Button } from '../components/Button'
 import { PageIntro } from '../components/PageIntro'
 import { Seo } from '../components/Seo'
 import { services } from '../data/services'
+import { ServiceIcon } from '../components/ServiceCard'
 
 export function ServiceDetail() {
   const { slug } = useParams()
@@ -56,6 +57,9 @@ export function ServiceDetail() {
               <img alt="" src="/cst-emblem-t.png" />
             </div>
             <span className="eyebrow">CST / {service.slug}</span>
+            <div className="detail-service-icon">
+              <ServiceIcon service={service} />
+            </div>
             <h3>
               Designed around
               <br />

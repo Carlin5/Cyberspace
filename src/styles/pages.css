@@ -218,7 +218,7 @@
   display: flex;
   align-items: center;
   gap: 13%;
-  min-height: 590px;
+  min-height: 480px;
   background: radial-gradient(circle at 20% 50%, #0c3d8e33, transparent 28rem);
 }
 
@@ -242,6 +242,9 @@
 .manifesto-orbit img {
   position: relative;
   width: 55%;
+  height: auto;
+  aspect-ratio: 410 / 290;
+  object-fit: contain;
   filter: drop-shadow(0 0 30px #22d3ee99);
   animation: spin 18s linear infinite;
 }
@@ -263,6 +266,13 @@
   padding: 18px 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #fff 7%,
+    #fff 93%,
+    transparent 100%
+  );
   white-space: nowrap;
   color: #7194be;
   font: 500 clamp(19px, 2vw, 30px) 'DM Mono', monospace;
@@ -309,6 +319,9 @@
 
 .intro-orbit img {
   width: 62%;
+  height: auto;
+  aspect-ratio: 410 / 290;
+  object-fit: contain;
   filter: drop-shadow(0 0 22px #22d3ee);
 }
 
@@ -388,6 +401,21 @@
 
 .panel-orbit img {
   width: 72%;
+  height: auto;
+  aspect-ratio: 410 / 290;
+  object-fit: contain;
+}
+
+.detail-service-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin: 0 0 18px;
+  border: 1px solid #1e7bff66;
+  border-radius: 10px;
+  background: #0d234b;
+  color: var(--cyan);
 }
 
 .detail-panel h3 {
@@ -815,6 +843,9 @@
 
 .not-found img {
   width: 100px;
+  height: auto;
+  aspect-ratio: 410 / 290;
+  object-fit: contain;
   filter: drop-shadow(0 0 30px #22d3ee);
 }
 
@@ -892,14 +923,27 @@
     height: 380px;
     pointer-events: none;
     opacity: 0.52;
-    mask-image: linear-gradient(to bottom, transparent 0, #fff 26%, #fff 72%, transparent);
+    mask-image: linear-gradient(
+      to bottom,
+      transparent 0,
+      #fff 12%,
+      #fff 88%,
+      transparent 100%
+    );
   }
 
   .hero::after {
     position: absolute;
     z-index: 1;
-    inset: 390px 0 0;
-    background: linear-gradient(to bottom, #03060f, transparent 30%, #03060f 92%);
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      transparent 0%,
+      transparent 28%,
+      #03060f66 52%,
+      #03060fdd 76%,
+      #03060f 100%
+    );
     content: '';
     pointer-events: none;
   }
@@ -984,11 +1028,12 @@
 
   .manifesto {
     display: block;
+    min-height: 0;
   }
 
   .manifesto-orbit {
     width: 80%;
-    margin: 0 auto 65px;
+    margin: 0 auto 45px;
   }
 
   .page-intro {

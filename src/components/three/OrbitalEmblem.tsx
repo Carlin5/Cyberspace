@@ -19,7 +19,7 @@ export function OrbitalEmblem() {
   return (
     <group ref={group}>
       <mesh>
-        <planeGeometry args={[1.25, 1.25]} />
+        <planeGeometry args={[1.25, 0.884]} />
         <meshBasicMaterial
           alphaTest={0.05}
           map={emblem}
