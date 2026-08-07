@@ -1,4 +1,4 @@
-import { Check, Clock3, ShieldCheck } from 'lucide-react'
+import { ArrowRight, Check, Clock3, ShieldCheck } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 import { PageIntro } from '../components/PageIntro'
 import { Seo } from '../components/Seo'
@@ -46,7 +46,7 @@ export function Pricing() {
                 type="button"
               >
                 Explore {plan.name}
-                <Check size={17} />
+                <ArrowRight size={17} />
               </button>
             </article>
           ))}

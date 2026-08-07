@@ -150,11 +150,16 @@ export function Home() {
 
         <section className="marquee">
           <motion.div
-            animate={{ x: ['0%', '-35%'] }}
+            animate={{ x: ['0%', '-50%'] }}
+            className="marquee-track"
             transition={{ duration: 24, ease: 'linear', repeat: Infinity }}
           >
-            INNOVATE <span>✦</span> SECURE <span>✦</span> CONNECT <span>✦</span>
-            INNOVATE <span>✦</span> SECURE <span>✦</span> CONNECT
+            <span>
+              INNOVATE <b>✦</b> SECURE <b>✦</b> CONNECT <b>✦</b>
+            </span>
+            <span>
+              INNOVATE <b>✦</b> SECURE <b>✦</b> CONNECT <b>✦</b>
+            </span>
           </motion.div>
         </section>
       </main>

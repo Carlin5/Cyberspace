@@ -122,6 +122,12 @@
   padding: 125px 8%;
 }
 
+.signal-section,
+.services-preview {
+  padding-top: 92px;
+  padding-bottom: 92px;
+}
+
 .section-heading {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -264,10 +270,16 @@
 }
 
 .marquee div {
+  display: flex;
   width: max-content;
 }
 
-.marquee span {
+.marquee-track > span {
+  display: block;
+  min-width: 50vw;
+}
+
+.marquee-track b {
   margin: 0 22px;
   color: var(--cyan);
 }
@@ -453,12 +465,13 @@
   gap: 16px;
   max-width: 1380px;
   margin: auto;
-  padding: 0 8% 80px;
+  padding: 0 8% 45px;
 }
 
 .price-card {
   display: flex;
   flex-direction: column;
+  min-height: 490px;
   padding: 33px 28px 28px;
   border: 1px solid var(--line);
   border-radius: 13px;
@@ -468,7 +481,6 @@
 .price-card:nth-child(2) {
   border-color: #1e7bff99;
   box-shadow: 0 20px 55px #1e7bff14;
-  transform: translateY(-14px);
 }
 
 .price-card h2 {
@@ -496,7 +508,9 @@
   grid-template-columns: 1fr 1fr;
   gap: 40px;
   max-width: 1100px;
-  margin-bottom: 80px;
+  margin-bottom: 40px;
+  padding-top: 70px;
+  padding-bottom: 70px;
 }
 
 .payment-strip > div {
@@ -643,7 +657,7 @@
   align-items: start;
   max-width: 1200px;
   margin: auto;
-  padding: 190px 8% 125px;
+  padding: 190px 8% 75px;
 }
 
 .contact-layout h1 {
@@ -920,6 +934,12 @@
     padding: 80px 7%;
   }
 
+  .signal-section,
+  .services-preview {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
   .flow-line {
     height: 60px;
     margin-top: -10px;
@@ -1009,11 +1029,11 @@
 
   .pricing-grid {
     grid-template-columns: 1fr;
-    padding: 0 7% 60px;
+    padding: 0 7% 35px;
   }
 
   .price-card:nth-child(2) {
-    transform: none;
+    min-height: 490px;
   }
 
   .payment-strip,
@@ -1024,6 +1044,11 @@
   .contact-layout {
     grid-template-columns: 1fr;
     gap: 50px;
+  }
+
+  .payment-strip {
+    padding-top: 55px;
+    padding-bottom: 55px;
   }
 
   .values h2 {
@@ -1040,7 +1065,7 @@
   }
 
   .contact-layout {
-    padding: 170px 7% 80px;
+    padding: 170px 7% 55px;
   }
 
   .form-card {

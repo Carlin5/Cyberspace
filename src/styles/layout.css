@@ -112,7 +112,7 @@ section {
 }
 
 footer {
-  padding: 70px 8% 25px;
+  padding: 48px 8% 20px;
   border-top: 1px solid var(--line);
   background: #02050d;
 }
@@ -125,8 +125,15 @@ footer {
   margin: auto;
 }
 
-.footer-logo {
-  width: 175px;
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.footer-brand .brand-emblem {
+  width: 40px;
+  height: 40px;
 }
 
 .footer-grid .muted {
@@ -168,7 +175,7 @@ footer {
   display: flex;
   justify-content: space-between;
   max-width: 1200px;
-  margin: 65px auto 0;
+  margin: 35px auto 0;
   padding-top: 20px;
   border-top: 1px solid var(--line);
   color: #5f718a;

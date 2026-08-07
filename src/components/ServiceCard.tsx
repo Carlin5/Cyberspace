@@ -14,11 +14,10 @@ export function ServiceCard({ service, index }: ServiceCardProps) {
   return (
     <motion.article
       className="service-card"
-      initial={{ opacity: 0, y: 25 }}
       transition={{ delay: index * 0.06 }}
       viewport={{ margin: '-60px', once: true }}
       whileHover={{ rotateX: 2, rotateY: -2, y: -8 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      whileInView={{ y: 0 }}
     >
       <div className="card-number">0{index + 1}</div>
       <div className="service-icon">

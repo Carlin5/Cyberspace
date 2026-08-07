@@ -6,7 +6,17 @@ export function Footer() {
     <footer>
       <div className="footer-grid">
         <div>
-          <img className="footer-logo" src="/cst-logo-t.png" alt="CST" />
+          <div className="footer-brand">
+            <img
+              alt=""
+              className="brand-emblem"
+              src="/cst-emblem-t.png"
+            />
+            <span className="brand-copy">
+              CYBERSPACE
+              <b>TECHNOLOGIES</b>
+            </span>
+          </div>
           <p className="muted">Technology solutions for a better tomorrow.</p>
           <p className="eyebrow">INNOVATE • SECURE • CONNECT</p>
         </div>
