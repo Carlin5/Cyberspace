@@ -1,0 +1,165 @@
+.nav-wrap {
+  position: absolute;
+  z-index: 20;
+  top: 0;
+  width: 100%;
+  padding: 20px 4.8%;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  max-width: 1380px;
+  height: 70px;
+  margin: auto;
+  padding: 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: rgba(3, 6, 15, 0.68);
+  backdrop-filter: blur(18px);
+}
+
+.brand {
+  display: block;
+  flex: 0 0 auto;
+}
+
+.brand img {
+  display: block;
+  width: 154px;
+  height: auto;
+}
+
+.desktop-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-left: auto;
+}
+
+.desktop-links a:not(.nav-cta) {
+  position: relative;
+  color: #aebbd0;
+  font-size: 12px;
+  letter-spacing: 0.05em;
+}
+
+.desktop-links a:not(.nav-cta)::after {
+  position: absolute;
+  right: 0;
+  bottom: -9px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--cyan);
+  content: '';
+  transition: 0.3s;
+}
+
+.desktop-links a.active,
+.desktop-links a:hover {
+  color: #fff;
+}
+
+.desktop-links a.active::after {
+  width: 100%;
+}
+
+.nav-cta {
+  padding: 12px 17px;
+  border-radius: 9px;
+  background: var(--blue);
+  box-shadow: 0 0 25px #1e7bff40;
+  font-size: 12px;
+}
+
+.menu-btn {
+  display: none;
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: #fff;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+main {
+  overflow: hidden;
+}
+
+section {
+  max-width: 1380px;
+  margin: auto;
+}
+
+footer {
+  padding: 70px 8% 25px;
+  border-top: 1px solid var(--line);
+  background: #02050d;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.7fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-logo {
+  width: 175px;
+}
+
+.footer-grid .muted {
+  margin: 22px 0;
+  font-size: 13px;
+}
+
+.footer-grid .eyebrow {
+  font-size: 9px;
+}
+
+.footer-title {
+  color: var(--cyan);
+  font: 11px 'DM Mono', monospace;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.footer-grid > div:not(:first-child) {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-grid a,
+.footer-grid span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #899ab2;
+  font-size: 12px;
+}
+
+.footer-grid a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 65px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: #5f718a;
+  font-size: 10px;
+}
+
+.footer-bottom span:last-child {
+  display: flex;
+  gap: 20px;
+}
